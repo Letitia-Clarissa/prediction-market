@@ -1,0 +1,3663 @@
+[
+  {
+    "market_id": "MKT-0001",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x398bb674dc2643c16554071e14ae531acfdd67d2",
+    "creator": "0x5aba1a8374eb35c0dc61e9b37ea22b8b695f27cd",
+    "created_at": "2025-08-21T03:30:12Z",
+    "end_time": "2025-10-29T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.175,
+        "implied_prob": 0.175
+      },
+      {
+        "name": "No",
+        "price": 0.825,
+        "implied_prob": 0.825
+      }
+    ],
+    "liquidity_usd": 169336.52,
+    "volume_24h_usd": 44608.98,
+    "volume_total_usd": 711236.14,
+    "fee_bps": 50,
+    "source_url": "https://augury.markets/ffyvnvqjt7",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0002",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0xad8352fee9715fc3391bdf82af289fecbb6a5e73",
+    "creator": "0x10890b01058478be93761a56d0aa0bc138227d1c",
+    "created_at": "2025-08-23T03:30:12Z",
+    "end_time": "2026-02-10T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 5",
+        "price": 0.554,
+        "implied_prob": 0.554
+      },
+      {
+        "name": "5\u201310",
+        "price": 0.369,
+        "implied_prob": 0.369
+      },
+      {
+        "name": "> 10",
+        "price": 0.077,
+        "implied_prob": 0.077
+      }
+    ],
+    "liquidity_usd": 73728.28,
+    "volume_24h_usd": 7907.89,
+    "volume_total_usd": 114699.97,
+    "fee_bps": 150,
+    "source_url": "https://augury.markets/4dxtad1ior",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0003",
+    "title": "Will Country Y form a coalition government?",
+    "category": "Politics",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x7330b0507e808d11d6f9901a954a542a7ee09918",
+    "creator": "0x825134784fc8a8e1e4eb2435ad84e0ad052f27b8",
+    "created_at": "2025-10-30T03:30:12Z",
+    "end_time": "2026-02-13T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.629,
+        "implied_prob": 0.629
+      },
+      {
+        "name": "No",
+        "price": 0.371,
+        "implied_prob": 0.371
+      }
+    ],
+    "liquidity_usd": 196125.62,
+    "volume_24h_usd": 22750.42,
+    "volume_total_usd": 1316197.63,
+    "fee_bps": 30,
+    "source_url": "https://predictx.xyz/markets/e8yfbntpbn",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0004",
+    "title": "Will Series H get renewed for Season 3?",
+    "category": "Entertainment",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x32c262ec6ab32b6073e5dd3a641c58ad50e49f09",
+    "creator": "0x5c6f1e3068cafb36fe9a1e8a5b83a6b296d43c95",
+    "created_at": "2025-08-28T03:30:12Z",
+    "end_time": "2026-02-21T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.841,
+        "implied_prob": 0.841
+      },
+      {
+        "name": "No",
+        "price": 0.159,
+        "implied_prob": 0.159
+      }
+    ],
+    "liquidity_usd": 195139.0,
+    "volume_24h_usd": 44206.74,
+    "volume_total_usd": 2349031.11,
+    "fee_bps": 100,
+    "source_url": "https://polymarket.com/market/pys280xkxw",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0005",
+    "title": "Will Fed cut rates at least 2 times in 2026?",
+    "category": "Macro",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x662bedec3cb78e127885c7de6e72d7cd4c737b35",
+    "creator": "0xe126236570d6cf0e97f46ed8bce7476acbdef8e9",
+    "created_at": "2025-09-03T03:30:12Z",
+    "end_time": "2025-10-30T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 2",
+        "price": 0.406,
+        "implied_prob": 0.406
+      },
+      {
+        "name": "2\u20135",
+        "price": 0.264,
+        "implied_prob": 0.264
+      },
+      {
+        "name": "> 5",
+        "price": 0.33,
+        "implied_prob": 0.33
+      }
+    ],
+    "liquidity_usd": 12030.32,
+    "volume_24h_usd": 49196.8,
+    "volume_total_usd": 3781196.12,
+    "fee_bps": 200,
+    "source_url": "https://polymarket.com/market/xdp5gjlqm5",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0006",
+    "title": "Will a Category 4+ hurricane make landfall in State I?",
+    "category": "Weather",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0x22a93bc29b1df104af6b1ba1cd91fc56585dd1fa",
+    "creator": "0xdb6bf4c876b4dd1e37960d23c5eb40f1b7cba7c1",
+    "created_at": "2025-07-02T03:30:12Z",
+    "end_time": "2025-07-13T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.812,
+        "implied_prob": 0.812
+      },
+      {
+        "name": "Option 2",
+        "price": 0.17,
+        "implied_prob": 0.17
+      },
+      {
+        "name": "Option 3",
+        "price": 0.018,
+        "implied_prob": 0.018
+      }
+    ],
+    "liquidity_usd": 13495.36,
+    "volume_24h_usd": 47595.98,
+    "volume_total_usd": 1472130.21,
+    "fee_bps": 50,
+    "source_url": "https://zeitgeist.pm/markets/hylurtp0lz",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0007",
+    "title": "Will Company D launch a foldable phone this year?",
+    "category": "Tech",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0x1332084f8b2d7d97720f7d61a0294f1c9c3877df",
+    "creator": "0x499bf33a22107943bb7aecaae68aed124b941bbf",
+    "created_at": "2025-09-30T03:30:12Z",
+    "end_time": "2025-11-25T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.289,
+        "implied_prob": 0.289
+      },
+      {
+        "name": "Option 2",
+        "price": 0.389,
+        "implied_prob": 0.389
+      },
+      {
+        "name": "Option 3",
+        "price": 0.209,
+        "implied_prob": 0.209
+      },
+      {
+        "name": "Option 4",
+        "price": 0.113,
+        "implied_prob": 0.113
+      }
+    ],
+    "liquidity_usd": 185848.83,
+    "volume_24h_usd": 47543.88,
+    "volume_total_usd": 4030374.62,
+    "fee_bps": 200,
+    "source_url": "https://zeitgeist.pm/markets/srcbpljd84",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0008",
+    "title": "Will a major lab release a multimodal 2T+ parameter model?",
+    "category": "AI",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x6df7651267a6c0141cdd0d7089770424e70acb40",
+    "creator": "0x63d1fa2e4b6777239b21cd5c40bd9ad775c6edf3",
+    "created_at": "2025-08-23T03:30:12Z",
+    "end_time": "2026-01-24T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.898,
+        "implied_prob": 0.898
+      },
+      {
+        "name": "No",
+        "price": 0.102,
+        "implied_prob": 0.102
+      }
+    ],
+    "liquidity_usd": 189189.07,
+    "volume_24h_usd": 23525.04,
+    "volume_total_usd": 1971812.96,
+    "fee_bps": 100,
+    "source_url": "https://foresight.xyz/markets/n4olr6n92x",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0009",
+    "title": "Will Party K keep majority in Parliament?",
+    "category": "Elections",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x6a27f5baddd65bcd01aefb61ad7be0c45289c21d",
+    "creator": "0x93e27440cea2759a64d367399f4fa49ab097e4c9",
+    "created_at": "2025-06-24T03:30:12Z",
+    "end_time": "2025-11-29T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.678,
+        "implied_prob": 0.678
+      },
+      {
+        "name": "No",
+        "price": 0.322,
+        "implied_prob": 0.322
+      }
+    ],
+    "liquidity_usd": 25540.97,
+    "volume_24h_usd": 42251.97,
+    "volume_total_usd": 786800.82,
+    "fee_bps": 50,
+    "source_url": "https://omen.eth.link/#/mwwyzx4w6x",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0010",
+    "title": "Will Referendum N pass?",
+    "category": "Elections",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0xed4d7cb51f2fdbffc5c087aa9df130e8e31de462",
+    "creator": "0xf471e27abf6b26176f057fd1a8f5631d7aa90c32",
+    "created_at": "2025-07-29T03:30:12Z",
+    "end_time": "2025-09-07T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.525,
+        "implied_prob": 0.525
+      },
+      {
+        "name": "No",
+        "price": 0.475,
+        "implied_prob": 0.475
+      }
+    ],
+    "liquidity_usd": 82016.42,
+    "volume_24h_usd": 20775.15,
+    "volume_total_usd": 662254.36,
+    "fee_bps": 150,
+    "source_url": "https://zeitgeist.pm/markets/uc1hh5lf6a",
+    "resolution": {
+      "outcome": "No"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0011",
+    "title": "Will Protocol O TVL exceed $5B in 2025?",
+    "category": "DeFi",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x11759739bea4a0fd61b7e52299b69486c1ae8d6e",
+    "creator": "0x6d6b554fa7116b520f8a6df6e0441827d5814368",
+    "created_at": "2025-10-02T03:30:12Z",
+    "end_time": "2026-03-27T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.326,
+        "implied_prob": 0.326
+      },
+      {
+        "name": "Option 2",
+        "price": 0.156,
+        "implied_prob": 0.156
+      },
+      {
+        "name": "Option 3",
+        "price": 0.518,
+        "implied_prob": 0.518
+      }
+    ],
+    "liquidity_usd": 33384.91,
+    "volume_24h_usd": 17912.11,
+    "volume_total_usd": 1772530.17,
+    "fee_bps": 50,
+    "source_url": "https://omen.eth.link/#/1wyuvxybj1",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0012",
+    "title": "Will Movie F gross over $1B worldwide?",
+    "category": "Entertainment",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0x655bc91029a4a774c164a7a0690432450b26b8dc",
+    "creator": "0x1d00ed99b6105c9de1d39864552818e5bdd3239c",
+    "created_at": "2025-09-24T03:30:12Z",
+    "end_time": "2026-02-22T03:30:12Z",
+    "status": "paused",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.272,
+        "implied_prob": 0.272
+      },
+      {
+        "name": "No",
+        "price": 0.728,
+        "implied_prob": 0.728
+      }
+    ],
+    "liquidity_usd": 17861.56,
+    "volume_24h_usd": 37048.45,
+    "volume_total_usd": 4334885.61,
+    "fee_bps": 30,
+    "source_url": "https://zeitgeist.pm/markets/xg1r11q7uw",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0013",
+    "title": "Will Artist G win Record of the Year?",
+    "category": "Entertainment",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0xd1dd9878ce7ca57201e5b823778254659ca11a4b",
+    "creator": "0xaed5925fb69f46cdadba8a65523f7321d1cde05c",
+    "created_at": "2025-09-22T03:30:12Z",
+    "end_time": "2026-01-19T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 100",
+        "price": 0.379,
+        "implied_prob": 0.379
+      },
+      {
+        "name": "100\u2013150",
+        "price": 0.552,
+        "implied_prob": 0.552
+      },
+      {
+        "name": "> 150",
+        "price": 0.069,
+        "implied_prob": 0.069
+      }
+    ],
+    "liquidity_usd": 110830.91,
+    "volume_24h_usd": 15141.02,
+    "volume_total_usd": 559588.85,
+    "fee_bps": 30,
+    "source_url": "https://foresight.xyz/markets/enf313fpoy",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0014",
+    "title": "Will City L mayoral runoff go to Candidate M?",
+    "category": "Elections",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x8fdc24ad81dd4c4e26f3750083f50edac24db2b7",
+    "creator": "0x014d8b814406c71e908326936a1f188f867af40c",
+    "created_at": "2025-07-08T03:30:12Z",
+    "end_time": "2025-09-12T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 2",
+        "price": 0.41,
+        "implied_prob": 0.41
+      },
+      {
+        "name": "2\u20135",
+        "price": 0.25,
+        "implied_prob": 0.25
+      },
+      {
+        "name": "> 5",
+        "price": 0.34,
+        "implied_prob": 0.34
+      }
+    ],
+    "liquidity_usd": 241416.36,
+    "volume_24h_usd": 39218.51,
+    "volume_total_usd": 4292534.73,
+    "fee_bps": 30,
+    "source_url": "https://omen.eth.link/#/m0w10lbt3g",
+    "resolution": {
+      "outcome": "Option 2"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0015",
+    "title": "Will Party K keep majority in Parliament?",
+    "category": "Elections",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x84c35cd515ebe6f77e8cb19d851a496b50d5f4ff",
+    "creator": "0x1a5caf29c01c5699af5c986a31b768447f4e71d7",
+    "created_at": "2025-09-26T03:30:12Z",
+    "end_time": "2025-10-19T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 200",
+        "price": 0.383,
+        "implied_prob": 0.383
+      },
+      {
+        "name": "200\u2013300",
+        "price": 0.211,
+        "implied_prob": 0.211
+      },
+      {
+        "name": "> 300",
+        "price": 0.406,
+        "implied_prob": 0.406
+      }
+    ],
+    "liquidity_usd": 235929.49,
+    "volume_24h_usd": 1849.19,
+    "volume_total_usd": 131226.58,
+    "fee_bps": 50,
+    "source_url": "https://augury.markets/6qdy4lmct6",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0016",
+    "title": "Will Country C reach the semi-finals?",
+    "category": "Sports",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x16b7669251782d89c28dd842e3f8413f4a91a992",
+    "creator": "0x9e5e0d1fc43990e8a43c67b26752d5f56c813172",
+    "created_at": "2025-09-03T03:30:12Z",
+    "end_time": "2025-10-11T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.19,
+        "implied_prob": 0.19
+      },
+      {
+        "name": "Option 2",
+        "price": 0.399,
+        "implied_prob": 0.399
+      },
+      {
+        "name": "Option 3",
+        "price": 0.053,
+        "implied_prob": 0.053
+      },
+      {
+        "name": "Option 4",
+        "price": 0.358,
+        "implied_prob": 0.358
+      }
+    ],
+    "liquidity_usd": 198120.39,
+    "volume_24h_usd": 11836.81,
+    "volume_total_usd": 767752.74,
+    "fee_bps": 30,
+    "source_url": "https://omen.eth.link/#/b85p8637zg",
+    "resolution": {
+      "outcome": "No"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0017",
+    "title": "Will a major stablecoin de-peg by >1% for 24h?",
+    "category": "DeFi",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0xa78d6ebc5693818c4fa1f6c5fc3880257798592f",
+    "creator": "0xb45d8b4d5af9cbb07fcc9b92a9d2a0f1052b6ced",
+    "created_at": "2025-08-13T03:30:12Z",
+    "end_time": "2025-12-25T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.035,
+        "implied_prob": 0.035
+      },
+      {
+        "name": "Option 2",
+        "price": 0.347,
+        "implied_prob": 0.347
+      },
+      {
+        "name": "Option 3",
+        "price": 0.618,
+        "implied_prob": 0.618
+      }
+    ],
+    "liquidity_usd": 236335.58,
+    "volume_24h_usd": 25272.22,
+    "volume_total_usd": 2957362.02,
+    "fee_bps": 150,
+    "source_url": "https://predictx.xyz/markets/0cehlxslg6",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0018",
+    "title": "Will an L2 flip mainnet fees for 7 days straight?",
+    "category": "DeFi",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0xbb778eb498e65c20f1eab3d4841b30e33157a2ff",
+    "creator": "0x2ae7ac440ca3bd0e6de0dc2bd4049e57a8e284c5",
+    "created_at": "2025-05-09T03:30:12Z",
+    "end_time": "2025-10-27T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.349,
+        "implied_prob": 0.349
+      },
+      {
+        "name": "Option 2",
+        "price": 0.364,
+        "implied_prob": 0.364
+      },
+      {
+        "name": "Option 3",
+        "price": 0.287,
+        "implied_prob": 0.287
+      }
+    ],
+    "liquidity_usd": 66458.36,
+    "volume_24h_usd": 24209.01,
+    "volume_total_usd": 2814207.61,
+    "fee_bps": 150,
+    "source_url": "https://zeitgeist.pm/markets/0xzamkygvw",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0019",
+    "title": "Will City J see >50 inches of snow this winter?",
+    "category": "Weather",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x4b0ab01468eb41e49322b96878a33cd17b190889",
+    "creator": "0x25813918c78707cb6db9051fe1e06ccfa6f6de6a",
+    "created_at": "2025-10-08T03:30:12Z",
+    "end_time": "2026-01-25T03:30:12Z",
+    "status": "paused",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 2",
+        "price": 0.121,
+        "implied_prob": 0.121
+      },
+      {
+        "name": "2\u20135",
+        "price": 0.388,
+        "implied_prob": 0.388
+      },
+      {
+        "name": "> 5",
+        "price": 0.491,
+        "implied_prob": 0.491
+      }
+    ],
+    "liquidity_usd": 46602.91,
+    "volume_24h_usd": 7030.59,
+    "volume_total_usd": 321595.38,
+    "fee_bps": 150,
+    "source_url": "https://predictx.xyz/markets/xtxmgtt0ia",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0020",
+    "title": "Will LLM E achieve >90% on benchmark MMLU?",
+    "category": "Tech",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0xe03109b0b633d084db59a542a340feea67ffac56",
+    "creator": "0x26c7d4bce8f8233aed1b34a9d3cb87d5f0ef1f73",
+    "created_at": "2025-06-13T03:30:12Z",
+    "end_time": "2025-10-06T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.406,
+        "implied_prob": 0.406
+      },
+      {
+        "name": "Option 2",
+        "price": 0.21,
+        "implied_prob": 0.21
+      },
+      {
+        "name": "Option 3",
+        "price": 0.384,
+        "implied_prob": 0.384
+      }
+    ],
+    "liquidity_usd": 62254.25,
+    "volume_24h_usd": 17307.99,
+    "volume_total_usd": 728939.4,
+    "fee_bps": 50,
+    "source_url": "https://polymarket.com/market/vh6t1ntmjs",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0021",
+    "title": "Will Referendum N pass?",
+    "category": "Elections",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x89b433938f5c7bb7b5282eff8d1d002a12370aee",
+    "creator": "0xa0860b848b6f2e83945c1f73b4d1fa0667ab1da5",
+    "created_at": "2025-07-02T03:30:12Z",
+    "end_time": "2025-09-28T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.113,
+        "implied_prob": 0.113
+      },
+      {
+        "name": "No",
+        "price": 0.887,
+        "implied_prob": 0.887
+      }
+    ],
+    "liquidity_usd": 92990.88,
+    "volume_24h_usd": 20696.51,
+    "volume_total_usd": 1464474.3,
+    "fee_bps": 100,
+    "source_url": "https://predictx.xyz/markets/9967i6yuj7",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0022",
+    "title": "Will Open benchmark P be surpassed by Model Q?",
+    "category": "AI",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x6e5c2fb8f06d5cf6c04f75f6aa19cb12bab51045",
+    "creator": "0x422786051956461eef9262471667143a9314f59c",
+    "created_at": "2025-09-15T03:30:12Z",
+    "end_time": "2025-12-11T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 200",
+        "price": 0.131,
+        "implied_prob": 0.131
+      },
+      {
+        "name": "200\u2013300",
+        "price": 0.194,
+        "implied_prob": 0.194
+      },
+      {
+        "name": "> 300",
+        "price": 0.675,
+        "implied_prob": 0.675
+      }
+    ],
+    "liquidity_usd": 52185.95,
+    "volume_24h_usd": 7209.58,
+    "volume_total_usd": 798574.23,
+    "fee_bps": 50,
+    "source_url": "https://foresight.xyz/markets/lm349el8hl",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0023",
+    "title": "Will Series H get renewed for Season 3?",
+    "category": "Entertainment",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x8f7b74bdc67a3abc1f768eb8c5e8a1ca5a0fa6cf",
+    "creator": "0x604889976c985016f1f2473777b54c1daa2f3228",
+    "created_at": "2025-05-06T03:30:12Z",
+    "end_time": "2025-10-22T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.325,
+        "implied_prob": 0.325
+      },
+      {
+        "name": "Option 2",
+        "price": 0.3,
+        "implied_prob": 0.3
+      },
+      {
+        "name": "Option 3",
+        "price": 0.375,
+        "implied_prob": 0.375
+      }
+    ],
+    "liquidity_usd": 81808.62,
+    "volume_24h_usd": 14015.01,
+    "volume_total_usd": 1373178.24,
+    "fee_bps": 30,
+    "source_url": "https://predictx.xyz/markets/8iogxpbwhv",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0024",
+    "title": "Will Candidate X win the 2025 election?",
+    "category": "Politics",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0xd8a9995d9db4912142b86262abaf872570502df8",
+    "creator": "0x7a6d710c44827bc811cd5d0b8f1dc4f75d7fc3c9",
+    "created_at": "2025-09-08T03:30:12Z",
+    "end_time": "2025-11-25T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 200",
+        "price": 0.312,
+        "implied_prob": 0.312
+      },
+      {
+        "name": "200\u2013300",
+        "price": 0.437,
+        "implied_prob": 0.437
+      },
+      {
+        "name": "> 300",
+        "price": 0.251,
+        "implied_prob": 0.251
+      }
+    ],
+    "liquidity_usd": 202278.08,
+    "volume_24h_usd": 3128.19,
+    "volume_total_usd": 139443.35,
+    "fee_bps": 100,
+    "source_url": "https://predictx.xyz/markets/mzwffhhcmk",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0025",
+    "title": "Will Country C reach the semi-finals?",
+    "category": "Sports",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0xd3bdca79467ae184e5f50cbb7a5183634d59975a",
+    "creator": "0x01c71d70f3b2a2e4a45e264b3ab0723a0bdf6216",
+    "created_at": "2025-08-17T03:30:12Z",
+    "end_time": "2025-11-06T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.316,
+        "implied_prob": 0.316
+      },
+      {
+        "name": "Option 2",
+        "price": 0.342,
+        "implied_prob": 0.342
+      },
+      {
+        "name": "Option 3",
+        "price": 0.298,
+        "implied_prob": 0.298
+      },
+      {
+        "name": "Option 4",
+        "price": 0.044,
+        "implied_prob": 0.044
+      }
+    ],
+    "liquidity_usd": 238123.14,
+    "volume_24h_usd": 25720.75,
+    "volume_total_usd": 2872678.79,
+    "fee_bps": 100,
+    "source_url": "https://foresight.xyz/markets/0dl5e11e9f",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0026",
+    "title": "Will a major lab release a multimodal 2T+ parameter model?",
+    "category": "AI",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x1c96f5241899cbda488b40ef71798ffe2d95acfc",
+    "creator": "0x01400c8a86b1894483c86ada1bbd016794bb1bb2",
+    "created_at": "2025-05-17T03:30:12Z",
+    "end_time": "2025-07-05T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.169,
+        "implied_prob": 0.169
+      },
+      {
+        "name": "No",
+        "price": 0.831,
+        "implied_prob": 0.831
+      }
+    ],
+    "liquidity_usd": 157205.97,
+    "volume_24h_usd": 7568.71,
+    "volume_total_usd": 464853.14,
+    "fee_bps": 100,
+    "source_url": "https://foresight.xyz/markets/8s2zge2j51",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0027",
+    "title": "Will Artist G win Record of the Year?",
+    "category": "Entertainment",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x1b0d005e2f0cba33e5d91a03806edc41754cb35f",
+    "creator": "0xfcb8c2e08ab05c6b43f6ff2403d6e7b98a690a24",
+    "created_at": "2025-06-18T03:30:12Z",
+    "end_time": "2025-07-11T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.063,
+        "implied_prob": 0.063
+      },
+      {
+        "name": "Option 2",
+        "price": 0.309,
+        "implied_prob": 0.309
+      },
+      {
+        "name": "Option 3",
+        "price": 0.358,
+        "implied_prob": 0.358
+      },
+      {
+        "name": "Option 4",
+        "price": 0.27,
+        "implied_prob": 0.27
+      }
+    ],
+    "liquidity_usd": 124288.82,
+    "volume_24h_usd": 25539.09,
+    "volume_total_usd": 376455.84,
+    "fee_bps": 100,
+    "source_url": "https://polymarket.com/market/47o3lqi7e1",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0028",
+    "title": "Will Team A win the championship this season?",
+    "category": "Sports",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x12adb0d51358a4f067b37c20df2d5aa94d01e72e",
+    "creator": "0xd50729d60a2324e0934680423e8accfc587e8625",
+    "created_at": "2025-07-07T03:30:12Z",
+    "end_time": "2025-11-10T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.312,
+        "implied_prob": 0.312
+      },
+      {
+        "name": "No",
+        "price": 0.688,
+        "implied_prob": 0.688
+      }
+    ],
+    "liquidity_usd": 30623.82,
+    "volume_24h_usd": 17914.37,
+    "volume_total_usd": 1721774.77,
+    "fee_bps": 200,
+    "source_url": "https://polymarket.com/market/h62c9t199d",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0029",
+    "title": "Will crude oil average above $100 next quarter?",
+    "category": "Macro",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x59b592fdcf820090759c52cd02b21851ba955fb6",
+    "creator": "0xa75b8e95ad6b420b9dc925c9a175155afdab503b",
+    "created_at": "2025-10-16T03:30:12Z",
+    "end_time": "2025-12-18T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.183,
+        "implied_prob": 0.183
+      },
+      {
+        "name": "Option 2",
+        "price": 0.246,
+        "implied_prob": 0.246
+      },
+      {
+        "name": "Option 3",
+        "price": 0.571,
+        "implied_prob": 0.571
+      }
+    ],
+    "liquidity_usd": 245674.83,
+    "volume_24h_usd": 19421.13,
+    "volume_total_usd": 2284977.0,
+    "fee_bps": 100,
+    "source_url": "https://augury.markets/m2zbppfo5m",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0030",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x1ff5feb6a9605f68e8a41687001da713af71c7e4",
+    "creator": "0xa6562074d92b1ac6c3068fae9346d0989f2f7f23",
+    "created_at": "2025-05-17T03:30:12Z",
+    "end_time": "2025-07-20T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.246,
+        "implied_prob": 0.246
+      },
+      {
+        "name": "Option 2",
+        "price": 0.639,
+        "implied_prob": 0.639
+      },
+      {
+        "name": "Option 3",
+        "price": 0.115,
+        "implied_prob": 0.115
+      }
+    ],
+    "liquidity_usd": 199899.04,
+    "volume_24h_usd": 1670.64,
+    "volume_total_usd": 38323.43,
+    "fee_bps": 50,
+    "source_url": "https://predictx.xyz/markets/gbcyh3fvl0",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0031",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0xcfe9148566790429b0e53bee0d447b1d2f7d46a3",
+    "creator": "0x3dbcdd82482de03dd37eb4d8a10592d952ebb462",
+    "created_at": "2025-07-21T03:30:12Z",
+    "end_time": "2025-12-16T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.25,
+        "implied_prob": 0.25
+      },
+      {
+        "name": "Option 2",
+        "price": 0.201,
+        "implied_prob": 0.201
+      },
+      {
+        "name": "Option 3",
+        "price": 0.198,
+        "implied_prob": 0.198
+      },
+      {
+        "name": "Option 4",
+        "price": 0.071,
+        "implied_prob": 0.071
+      },
+      {
+        "name": "Option 5",
+        "price": 0.28,
+        "implied_prob": 0.28
+      }
+    ],
+    "liquidity_usd": 69412.1,
+    "volume_24h_usd": 22907.86,
+    "volume_total_usd": 2494257.27,
+    "fee_bps": 30,
+    "source_url": "https://polymarket.com/market/u84xyjoa21",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0032",
+    "title": "Will Referendum N pass?",
+    "category": "Elections",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x6547ad618ad5a9411fad4be42cecc9aabaf4660b",
+    "creator": "0x93b38cea8dde2124cc2a515b4c544d7d9f1e8d64",
+    "created_at": "2025-09-16T03:30:12Z",
+    "end_time": "2026-02-23T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.439,
+        "implied_prob": 0.439
+      },
+      {
+        "name": "No",
+        "price": 0.561,
+        "implied_prob": 0.561
+      }
+    ],
+    "liquidity_usd": 56330.62,
+    "volume_24h_usd": 30417.19,
+    "volume_total_usd": 3521969.55,
+    "fee_bps": 150,
+    "source_url": "https://polymarket.com/market/b4ehou6qlz",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0033",
+    "title": "Will Referendum N pass?",
+    "category": "Elections",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x66708bfec800b3e418410f7886a2f7c2ec03f308",
+    "creator": "0x1bc6ac9901d01714b3a06189b6e894c79cdf5628",
+    "created_at": "2025-09-15T03:30:12Z",
+    "end_time": "2025-12-11T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.369,
+        "implied_prob": 0.369
+      },
+      {
+        "name": "Option 2",
+        "price": 0.366,
+        "implied_prob": 0.366
+      },
+      {
+        "name": "Option 3",
+        "price": 0.061,
+        "implied_prob": 0.061
+      },
+      {
+        "name": "Option 4",
+        "price": 0.204,
+        "implied_prob": 0.204
+      }
+    ],
+    "liquidity_usd": 1676.02,
+    "volume_24h_usd": 13676.39,
+    "volume_total_usd": 1282435.79,
+    "fee_bps": 100,
+    "source_url": "https://polymarket.com/market/6yriaddur8",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0034",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x61de02a5ef4b55167db76e22bfd1e7979c9debe7",
+    "creator": "0x7e71a0d8bb3fd8b96b7aa2de90e8772c554886d1",
+    "created_at": "2025-10-05T03:30:12Z",
+    "end_time": "2025-12-16T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 100",
+        "price": 0.451,
+        "implied_prob": 0.451
+      },
+      {
+        "name": "100\u2013150",
+        "price": 0.191,
+        "implied_prob": 0.191
+      },
+      {
+        "name": "> 150",
+        "price": 0.358,
+        "implied_prob": 0.358
+      }
+    ],
+    "liquidity_usd": 114459.43,
+    "volume_24h_usd": 48864.55,
+    "volume_total_usd": 1733561.06,
+    "fee_bps": 100,
+    "source_url": "https://foresight.xyz/markets/pudrl90aob",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0035",
+    "title": "Will Policy Z pass before Q4 2025?",
+    "category": "Politics",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0xdd5c9b571a05ac851e7db6431d3d35c0aa1e798f",
+    "creator": "0x0b869eceb2d1a95e69b3654c29e8d85b833bae2b",
+    "created_at": "2025-05-25T03:30:12Z",
+    "end_time": "2025-11-11T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.76,
+        "implied_prob": 0.76
+      },
+      {
+        "name": "No",
+        "price": 0.24,
+        "implied_prob": 0.24
+      }
+    ],
+    "liquidity_usd": 127330.27,
+    "volume_24h_usd": 10342.56,
+    "volume_total_usd": 945396.17,
+    "fee_bps": 150,
+    "source_url": "https://foresight.xyz/markets/9gtwz1uu7z",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0036",
+    "title": "Will a major stablecoin de-peg by >1% for 24h?",
+    "category": "DeFi",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x38579a83a68cbb066caf0b3dd73ab59b3b37f1fb",
+    "creator": "0x10442d07e0e9cad4c81b8f8c2865ea54f978ca15",
+    "created_at": "2025-10-27T03:30:12Z",
+    "end_time": "2026-03-16T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.408,
+        "implied_prob": 0.408
+      },
+      {
+        "name": "Option 2",
+        "price": 0.087,
+        "implied_prob": 0.087
+      },
+      {
+        "name": "Option 3",
+        "price": 0.037,
+        "implied_prob": 0.037
+      },
+      {
+        "name": "Option 4",
+        "price": 0.468,
+        "implied_prob": 0.468
+      }
+    ],
+    "liquidity_usd": 95527.14,
+    "volume_24h_usd": 2653.25,
+    "volume_total_usd": 57235.54,
+    "fee_bps": 100,
+    "source_url": "https://augury.markets/ix7ib5n2ej",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0037",
+    "title": "Will LLM E achieve >90% on benchmark MMLU?",
+    "category": "Tech",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x1fc8a3a3ad3deb6d1a0b01241de6765610b1b0d5",
+    "creator": "0x84a94e6d023bcd4a4efdaf0d2096813bb3ed2294",
+    "created_at": "2025-07-27T03:30:12Z",
+    "end_time": "2025-12-12T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.166,
+        "implied_prob": 0.166
+      },
+      {
+        "name": "No",
+        "price": 0.834,
+        "implied_prob": 0.834
+      }
+    ],
+    "liquidity_usd": 111666.45,
+    "volume_24h_usd": 2192.58,
+    "volume_total_usd": 256712.88,
+    "fee_bps": 30,
+    "source_url": "https://augury.markets/eyub19txcy",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0038",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0x579499556033b6d2be754829dd284e11080969e8",
+    "creator": "0x8f7c53cb47868adc92872fafb75371503e5770f5",
+    "created_at": "2025-06-04T03:30:12Z",
+    "end_time": "2025-10-13T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.82,
+        "implied_prob": 0.82
+      },
+      {
+        "name": "No",
+        "price": 0.18,
+        "implied_prob": 0.18
+      }
+    ],
+    "liquidity_usd": 89606.02,
+    "volume_24h_usd": 33564.78,
+    "volume_total_usd": 1101622.61,
+    "fee_bps": 50,
+    "source_url": "https://zeitgeist.pm/markets/zs34jtgxnx",
+    "resolution": {
+      "outcome": "Yes"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0039",
+    "title": "Will Company D launch a foldable phone this year?",
+    "category": "Tech",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x25b13cb7732d0092a09042f990ba417fd2d9cd2a",
+    "creator": "0x4b5793613d8621790c81729deca85083cc69bcb1",
+    "created_at": "2025-06-20T03:30:12Z",
+    "end_time": "2025-10-08T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.151,
+        "implied_prob": 0.151
+      },
+      {
+        "name": "Option 2",
+        "price": 0.07,
+        "implied_prob": 0.07
+      },
+      {
+        "name": "Option 3",
+        "price": 0.586,
+        "implied_prob": 0.586
+      },
+      {
+        "name": "Option 4",
+        "price": 0.193,
+        "implied_prob": 0.193
+      }
+    ],
+    "liquidity_usd": 121971.96,
+    "volume_24h_usd": 24105.5,
+    "volume_total_usd": 1845664.09,
+    "fee_bps": 100,
+    "source_url": "https://foresight.xyz/markets/eri4k5ogz2",
+    "resolution": {
+      "outcome": "Yes"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0040",
+    "title": "Will Policy Z pass before Q4 2025?",
+    "category": "Politics",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x388287f9c62d13cf18cc9a06acd791459be6a4f0",
+    "creator": "0xc270de83c8b9a5af146a630be8b895d3f7602888",
+    "created_at": "2025-09-08T03:30:12Z",
+    "end_time": "2025-12-04T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.22,
+        "implied_prob": 0.22
+      },
+      {
+        "name": "Option 2",
+        "price": 0.238,
+        "implied_prob": 0.238
+      },
+      {
+        "name": "Option 3",
+        "price": 0.387,
+        "implied_prob": 0.387
+      },
+      {
+        "name": "Option 4",
+        "price": 0.155,
+        "implied_prob": 0.155
+      }
+    ],
+    "liquidity_usd": 27092.51,
+    "volume_24h_usd": 21303.58,
+    "volume_total_usd": 1566753.45,
+    "fee_bps": 30,
+    "source_url": "https://foresight.xyz/markets/mesjt2jpnr",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0041",
+    "title": "Will Series H get renewed for Season 3?",
+    "category": "Entertainment",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0xb446b5825392be3b3343dd5c11f70dfd55ee942c",
+    "creator": "0x86c286f05dc71850a615d244f5266c5679fadbc8",
+    "created_at": "2025-07-05T03:30:12Z",
+    "end_time": "2025-12-09T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.25,
+        "implied_prob": 0.25
+      },
+      {
+        "name": "Option 2",
+        "price": 0.286,
+        "implied_prob": 0.286
+      },
+      {
+        "name": "Option 3",
+        "price": 0.147,
+        "implied_prob": 0.147
+      },
+      {
+        "name": "Option 4",
+        "price": 0.126,
+        "implied_prob": 0.126
+      },
+      {
+        "name": "Option 5",
+        "price": 0.191,
+        "implied_prob": 0.191
+      }
+    ],
+    "liquidity_usd": 120751.56,
+    "volume_24h_usd": 12890.99,
+    "volume_total_usd": 710619.81,
+    "fee_bps": 100,
+    "source_url": "https://omen.eth.link/#/4h20rape6w",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0042",
+    "title": "Will Artist G win Record of the Year?",
+    "category": "Entertainment",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x58c565a99a8f458c7197fdae696e155ab96ecfb8",
+    "creator": "0x72d234bb361e70c8f191e63b728205ed7de82f89",
+    "created_at": "2025-08-27T03:30:12Z",
+    "end_time": "2026-01-24T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.433,
+        "implied_prob": 0.433
+      },
+      {
+        "name": "Option 2",
+        "price": 0.05,
+        "implied_prob": 0.05
+      },
+      {
+        "name": "Option 3",
+        "price": 0.384,
+        "implied_prob": 0.384
+      },
+      {
+        "name": "Option 4",
+        "price": 0.133,
+        "implied_prob": 0.133
+      }
+    ],
+    "liquidity_usd": 12403.47,
+    "volume_24h_usd": 4948.74,
+    "volume_total_usd": 139249.13,
+    "fee_bps": 150,
+    "source_url": "https://foresight.xyz/markets/q05pxt6rid",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0043",
+    "title": "Will Artist G win Record of the Year?",
+    "category": "Entertainment",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0x4cc9c83e63bad31a8c9b4a84312177b752f0f427",
+    "creator": "0x01036c75b01c24682e460fb6f3f3b1a36fe2bb81",
+    "created_at": "2025-09-21T03:30:12Z",
+    "end_time": "2025-12-14T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.355,
+        "implied_prob": 0.355
+      },
+      {
+        "name": "Option 2",
+        "price": 0.254,
+        "implied_prob": 0.254
+      },
+      {
+        "name": "Option 3",
+        "price": 0.391,
+        "implied_prob": 0.391
+      }
+    ],
+    "liquidity_usd": 131067.4,
+    "volume_24h_usd": 37914.67,
+    "volume_total_usd": 812545.05,
+    "fee_bps": 30,
+    "source_url": "https://zeitgeist.pm/markets/rkmby9ipa2",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0044",
+    "title": "Will BTC close above $100k in 2025?",
+    "category": "Crypto",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0xfc05281758a5eb06b40b8879857d9d287d87c8be",
+    "creator": "0x95951fd3ac24651a0f20130a679903b0eaed7a5b",
+    "created_at": "2025-10-28T03:30:12Z",
+    "end_time": "2025-11-14T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.328,
+        "implied_prob": 0.328
+      },
+      {
+        "name": "Option 2",
+        "price": 0.45,
+        "implied_prob": 0.45
+      },
+      {
+        "name": "Option 3",
+        "price": 0.222,
+        "implied_prob": 0.222
+      }
+    ],
+    "liquidity_usd": 172842.48,
+    "volume_24h_usd": 34420.33,
+    "volume_total_usd": 862691.84,
+    "fee_bps": 100,
+    "source_url": "https://foresight.xyz/markets/632cwt04ch",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0045",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x61a57ae22652f755f55c6b993ce4f76bf98f443d",
+    "creator": "0x0db488e2052593c16ebbc2db9e94b910c5d6dd3a",
+    "created_at": "2025-09-01T03:30:12Z",
+    "end_time": "2026-01-22T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.699,
+        "implied_prob": 0.699
+      },
+      {
+        "name": "No",
+        "price": 0.301,
+        "implied_prob": 0.301
+      }
+    ],
+    "liquidity_usd": 48683.3,
+    "volume_24h_usd": 32843.83,
+    "volume_total_usd": 2411987.05,
+    "fee_bps": 30,
+    "source_url": "https://foresight.xyz/markets/va1nkbtfsh",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0046",
+    "title": "Will 2025 be a top-3 warmest year on record?",
+    "category": "Weather",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x2287a39b31c5e1a655904f9f720d35cd10fedd0b",
+    "creator": "0x170383847b2b09a024c90a064dad0da36f15d828",
+    "created_at": "2025-06-05T03:30:12Z",
+    "end_time": "2025-10-19T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.027,
+        "implied_prob": 0.027
+      },
+      {
+        "name": "Option 2",
+        "price": 0.221,
+        "implied_prob": 0.221
+      },
+      {
+        "name": "Option 3",
+        "price": 0.047,
+        "implied_prob": 0.047
+      },
+      {
+        "name": "Option 4",
+        "price": 0.277,
+        "implied_prob": 0.277
+      },
+      {
+        "name": "Option 5",
+        "price": 0.428,
+        "implied_prob": 0.428
+      }
+    ],
+    "liquidity_usd": 72800.87,
+    "volume_24h_usd": 19716.12,
+    "volume_total_usd": 406554.45,
+    "fee_bps": 30,
+    "source_url": "https://polymarket.com/market/q7aitmofmm",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0047",
+    "title": "Will Protocol O TVL exceed $5B in 2025?",
+    "category": "DeFi",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x16f9a332fe58328cd4b82ff2ee58f15ebce667ee",
+    "creator": "0xe4c12c94933a5b789b5d7230c046bfc1efd75736",
+    "created_at": "2025-05-23T03:30:12Z",
+    "end_time": "2025-08-03T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.089,
+        "implied_prob": 0.089
+      },
+      {
+        "name": "Option 2",
+        "price": 0.526,
+        "implied_prob": 0.526
+      },
+      {
+        "name": "Option 3",
+        "price": 0.385,
+        "implied_prob": 0.385
+      }
+    ],
+    "liquidity_usd": 222655.32,
+    "volume_24h_usd": 40742.93,
+    "volume_total_usd": 397269.19,
+    "fee_bps": 150,
+    "source_url": "https://omen.eth.link/#/b0nlw0vs52",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0048",
+    "title": "Will Ethereum activate proposal P-7702 by Q2 2026?",
+    "category": "Crypto",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0xd769082d7b1cfb26729b374becb117586c8f66ce",
+    "creator": "0x9a2d2b64c7a123947d80e3976193898d02a0dad4",
+    "created_at": "2025-10-20T03:30:12Z",
+    "end_time": "2025-12-28T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.293,
+        "implied_prob": 0.293
+      },
+      {
+        "name": "Option 2",
+        "price": 0.401,
+        "implied_prob": 0.401
+      },
+      {
+        "name": "Option 3",
+        "price": 0.306,
+        "implied_prob": 0.306
+      }
+    ],
+    "liquidity_usd": 99204.99,
+    "volume_24h_usd": 36758.5,
+    "volume_total_usd": 2592933.96,
+    "fee_bps": 50,
+    "source_url": "https://foresight.xyz/markets/7bpgyvyv2g",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0049",
+    "title": "Will Open benchmark P be surpassed by Model Q?",
+    "category": "AI",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x63309f81b9cb6d499e97b7ce34317cb39605c3ab",
+    "creator": "0x4148c1569fd3de770227de7de089a8095ec12d56",
+    "created_at": "2025-10-07T03:30:12Z",
+    "end_time": "2025-12-29T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.264,
+        "implied_prob": 0.264
+      },
+      {
+        "name": "Option 2",
+        "price": 0.068,
+        "implied_prob": 0.068
+      },
+      {
+        "name": "Option 3",
+        "price": 0.482,
+        "implied_prob": 0.482
+      },
+      {
+        "name": "Option 4",
+        "price": 0.186,
+        "implied_prob": 0.186
+      }
+    ],
+    "liquidity_usd": 224433.68,
+    "volume_24h_usd": 41013.24,
+    "volume_total_usd": 3866605.94,
+    "fee_bps": 50,
+    "source_url": "https://predictx.xyz/markets/tfvge2l4zj",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0050",
+    "title": "Will City L mayoral runoff go to Candidate M?",
+    "category": "Elections",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x0783eb8c2ddfa2b7b80ea91708a494e534571240",
+    "creator": "0x983552b43195727a106299db94dba8fc72de77ab",
+    "created_at": "2025-07-07T03:30:12Z",
+    "end_time": "2025-09-29T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.455,
+        "implied_prob": 0.455
+      },
+      {
+        "name": "No",
+        "price": 0.545,
+        "implied_prob": 0.545
+      }
+    ],
+    "liquidity_usd": 44165.68,
+    "volume_24h_usd": 18710.78,
+    "volume_total_usd": 194228.13,
+    "fee_bps": 50,
+    "source_url": "https://polymarket.com/market/qii4w6ozx2",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0051",
+    "title": "Will Party K keep majority in Parliament?",
+    "category": "Elections",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0xdc5ac86698f65d9c6c83a1e97978d2f11dc67a1d",
+    "creator": "0xeea0228693a59e4f6f510f624580bd5dd3b65668",
+    "created_at": "2025-07-01T03:30:12Z",
+    "end_time": "2025-08-05T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.182,
+        "implied_prob": 0.182
+      },
+      {
+        "name": "No",
+        "price": 0.818,
+        "implied_prob": 0.818
+      }
+    ],
+    "liquidity_usd": 211518.68,
+    "volume_24h_usd": 14112.87,
+    "volume_total_usd": 693828.08,
+    "fee_bps": 30,
+    "source_url": "https://predictx.xyz/markets/xrgn74f9ye",
+    "resolution": {
+      "outcome": "Yes"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0052",
+    "title": "Will Policy Z pass before Q4 2025?",
+    "category": "Politics",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0xbe976d63607bb4e900759f1b8dc48893aaaa899e",
+    "creator": "0x807e955f42b94c4a99a4b0721c4944b9eba52c32",
+    "created_at": "2025-06-28T03:30:12Z",
+    "end_time": "2025-12-20T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.815,
+        "implied_prob": 0.815
+      },
+      {
+        "name": "No",
+        "price": 0.185,
+        "implied_prob": 0.185
+      }
+    ],
+    "liquidity_usd": 247559.3,
+    "volume_24h_usd": 4233.17,
+    "volume_total_usd": 375404.58,
+    "fee_bps": 200,
+    "source_url": "https://augury.markets/sb98v341on",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0053",
+    "title": "Will Referendum N pass?",
+    "category": "Elections",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0xfe3a64864c658f185d9a44c497a3ac8af500168a",
+    "creator": "0x5b40909e391f196cac2124a17fcbac4c406f4d21",
+    "created_at": "2025-09-18T03:30:12Z",
+    "end_time": "2025-11-17T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 50",
+        "price": 0.328,
+        "implied_prob": 0.328
+      },
+      {
+        "name": "50\u2013100",
+        "price": 0.336,
+        "implied_prob": 0.336
+      },
+      {
+        "name": "> 100",
+        "price": 0.336,
+        "implied_prob": 0.336
+      }
+    ],
+    "liquidity_usd": 210537.34,
+    "volume_24h_usd": 2716.29,
+    "volume_total_usd": 178124.66,
+    "fee_bps": 50,
+    "source_url": "https://augury.markets/9hoxdtpwdp",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0054",
+    "title": "Will BTC close above $100k in 2025?",
+    "category": "Crypto",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0xa4be98f76dcc80fd79e5a6af18f17ca2063bea51",
+    "creator": "0xab23b971848d7f00c01ca7ad29e02a7e0b2204c7",
+    "created_at": "2025-10-12T03:30:12Z",
+    "end_time": "2026-03-14T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.846,
+        "implied_prob": 0.846
+      },
+      {
+        "name": "No",
+        "price": 0.154,
+        "implied_prob": 0.154
+      }
+    ],
+    "liquidity_usd": 194420.67,
+    "volume_24h_usd": 938.24,
+    "volume_total_usd": 123678.52,
+    "fee_bps": 50,
+    "source_url": "https://zeitgeist.pm/markets/gv3dr2h2p3",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0055",
+    "title": "Will a Category 4+ hurricane make landfall in State I?",
+    "category": "Weather",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0xb87e01d9c07021ae6ccb3a86f9027fac5031815c",
+    "creator": "0x83ca43caf72a0a465cc0be2c71eb953a5c51bd63",
+    "created_at": "2025-05-08T03:30:12Z",
+    "end_time": "2025-10-09T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.178,
+        "implied_prob": 0.178
+      },
+      {
+        "name": "Option 2",
+        "price": 0.209,
+        "implied_prob": 0.209
+      },
+      {
+        "name": "Option 3",
+        "price": 0.613,
+        "implied_prob": 0.613
+      }
+    ],
+    "liquidity_usd": 209188.56,
+    "volume_24h_usd": 39655.08,
+    "volume_total_usd": 3742718.47,
+    "fee_bps": 150,
+    "source_url": "https://augury.markets/qr6f7qnezw",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0056",
+    "title": "Will Movie F gross over $1B worldwide?",
+    "category": "Entertainment",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x9ca92fd1d7f9d4bb359e9290f07c087cd7380bf2",
+    "creator": "0x4a174bdb07cd6c57ad1e5064f8cc1eb0fae15952",
+    "created_at": "2025-05-06T03:30:12Z",
+    "end_time": "2025-10-05T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.809,
+        "implied_prob": 0.809
+      },
+      {
+        "name": "No",
+        "price": 0.191,
+        "implied_prob": 0.191
+      }
+    ],
+    "liquidity_usd": 28221.76,
+    "volume_24h_usd": 23276.71,
+    "volume_total_usd": 1311928.11,
+    "fee_bps": 100,
+    "source_url": "https://omen.eth.link/#/uczh9ier7u",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0057",
+    "title": "Will US CPI YoY fall below 2% by Q4 2025?",
+    "category": "Macro",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x8de75abfe3e162f121223f06ae76b030cd859ac7",
+    "creator": "0xa8879e4c354d24f92822bec21f9753baf27f810e",
+    "created_at": "2025-08-09T03:30:12Z",
+    "end_time": "2025-11-14T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 2",
+        "price": 0.278,
+        "implied_prob": 0.278
+      },
+      {
+        "name": "2\u20135",
+        "price": 0.461,
+        "implied_prob": 0.461
+      },
+      {
+        "name": "> 5",
+        "price": 0.261,
+        "implied_prob": 0.261
+      }
+    ],
+    "liquidity_usd": 126139.71,
+    "volume_24h_usd": 21146.46,
+    "volume_total_usd": 275451.83,
+    "fee_bps": 200,
+    "source_url": "https://augury.markets/187f8tsxk6",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0058",
+    "title": "Will Country C reach the semi-finals?",
+    "category": "Sports",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x10a93e4087a18359fe52d5545fd1b7fc4cf6e291",
+    "creator": "0x37df1fc16e68bc22680dd487004fd7ae67b314f1",
+    "created_at": "2025-07-09T03:30:12Z",
+    "end_time": "2025-10-10T03:30:12Z",
+    "status": "paused",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 100",
+        "price": 0.238,
+        "implied_prob": 0.238
+      },
+      {
+        "name": "100\u2013150",
+        "price": 0.498,
+        "implied_prob": 0.498
+      },
+      {
+        "name": "> 150",
+        "price": 0.264,
+        "implied_prob": 0.264
+      }
+    ],
+    "liquidity_usd": 183044.31,
+    "volume_24h_usd": 45008.72,
+    "volume_total_usd": 1001794.96,
+    "fee_bps": 150,
+    "source_url": "https://foresight.xyz/markets/0uu5wryesu",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0059",
+    "title": "Will Team A win the championship this season?",
+    "category": "Sports",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0x8c21c8dda4ab19d08575e1233e9d888c171de745",
+    "creator": "0xde9c5b0d3d23221bc1cc01c80141acce3e251dff",
+    "created_at": "2025-09-23T03:30:12Z",
+    "end_time": "2025-12-20T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 100",
+        "price": 0.165,
+        "implied_prob": 0.165
+      },
+      {
+        "name": "100\u2013150",
+        "price": 0.302,
+        "implied_prob": 0.302
+      },
+      {
+        "name": "> 150",
+        "price": 0.533,
+        "implied_prob": 0.533
+      }
+    ],
+    "liquidity_usd": 173474.12,
+    "volume_24h_usd": 17869.27,
+    "volume_total_usd": 234146.41,
+    "fee_bps": 150,
+    "source_url": "https://zeitgeist.pm/markets/mfs0iuduah",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0060",
+    "title": "Will LLM E achieve >90% on benchmark MMLU?",
+    "category": "Tech",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0xf256331f112cb8051494f784d31d7a2f717a1269",
+    "creator": "0x1ef1f59f1db4b94ca679674c147a2101af6a2911",
+    "created_at": "2025-10-29T03:30:12Z",
+    "end_time": "2025-11-30T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.452,
+        "implied_prob": 0.452
+      },
+      {
+        "name": "No",
+        "price": 0.548,
+        "implied_prob": 0.548
+      }
+    ],
+    "liquidity_usd": 230159.06,
+    "volume_24h_usd": 42564.84,
+    "volume_total_usd": 2606349.28,
+    "fee_bps": 100,
+    "source_url": "https://omen.eth.link/#/112hxrjm4t",
+    "resolution": {
+      "outcome": "Yes"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0061",
+    "title": "Will Ethereum activate proposal P-7702 by Q2 2026?",
+    "category": "Crypto",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x97887820496ac40925c9ca66f603341bd1280a68",
+    "creator": "0x607059517b37ca24f3af1d3449c9fb99498651d8",
+    "created_at": "2025-08-11T03:30:12Z",
+    "end_time": "2025-11-22T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.227,
+        "implied_prob": 0.227
+      },
+      {
+        "name": "Option 2",
+        "price": 0.165,
+        "implied_prob": 0.165
+      },
+      {
+        "name": "Option 3",
+        "price": 0.205,
+        "implied_prob": 0.205
+      },
+      {
+        "name": "Option 4",
+        "price": 0.403,
+        "implied_prob": 0.403
+      }
+    ],
+    "liquidity_usd": 9477.29,
+    "volume_24h_usd": 8843.46,
+    "volume_total_usd": 792775.18,
+    "fee_bps": 100,
+    "source_url": "https://predictx.xyz/markets/kxlojsyt5w",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0062",
+    "title": "Will Player B score 30+ in the finals?",
+    "category": "Sports",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x373bcd6dead442a3320c47f6e340c48a0bc0e541",
+    "creator": "0xfeae6dd3981a9c8719c5dbcbe31346d08b18734c",
+    "created_at": "2025-09-06T03:30:12Z",
+    "end_time": "2026-03-01T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 2",
+        "price": 0.543,
+        "implied_prob": 0.543
+      },
+      {
+        "name": "2\u20135",
+        "price": 0.422,
+        "implied_prob": 0.422
+      },
+      {
+        "name": "> 5",
+        "price": 0.035,
+        "implied_prob": 0.035
+      }
+    ],
+    "liquidity_usd": 185680.9,
+    "volume_24h_usd": 23364.77,
+    "volume_total_usd": 2688204.35,
+    "fee_bps": 30,
+    "source_url": "https://foresight.xyz/markets/frnlx6b02b",
+    "resolution": {
+      "outcome": "No"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0063",
+    "title": "Will a major stablecoin de-peg by >1% for 24h?",
+    "category": "DeFi",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0xc4d275cac41c7be56e12416b85bca27a034913bc",
+    "creator": "0xa296f7d229541566d900893174d0992f2908ced7",
+    "created_at": "2025-05-20T03:30:12Z",
+    "end_time": "2025-08-27T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.301,
+        "implied_prob": 0.301
+      },
+      {
+        "name": "Option 2",
+        "price": 0.298,
+        "implied_prob": 0.298
+      },
+      {
+        "name": "Option 3",
+        "price": 0.098,
+        "implied_prob": 0.098
+      },
+      {
+        "name": "Option 4",
+        "price": 0.303,
+        "implied_prob": 0.303
+      }
+    ],
+    "liquidity_usd": 171469.46,
+    "volume_24h_usd": 26745.53,
+    "volume_total_usd": 905016.22,
+    "fee_bps": 50,
+    "source_url": "https://zeitgeist.pm/markets/ih83j0nphh",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0064",
+    "title": "Will US CPI YoY fall below 2% by Q4 2025?",
+    "category": "Macro",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0xbabbb41053efff9b049465f8948ee2582102ddbe",
+    "creator": "0x4e9c45e5fc2dac02304b6fe05b77dd11d2284e99",
+    "created_at": "2025-07-18T03:30:12Z",
+    "end_time": "2025-08-31T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.022,
+        "implied_prob": 0.022
+      },
+      {
+        "name": "Option 2",
+        "price": 0.285,
+        "implied_prob": 0.285
+      },
+      {
+        "name": "Option 3",
+        "price": 0.693,
+        "implied_prob": 0.693
+      }
+    ],
+    "liquidity_usd": 59253.66,
+    "volume_24h_usd": 22548.83,
+    "volume_total_usd": 814951.6,
+    "fee_bps": 200,
+    "source_url": "https://augury.markets/8suoc1y5ay",
+    "resolution": {
+      "outcome": "Yes"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0065",
+    "title": "Will Movie F gross over $1B worldwide?",
+    "category": "Entertainment",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x7ffec2dc4cb89143c60366af24cbee9515376491",
+    "creator": "0x652a18faabe8a171c4fa43698e8867bd59c0b7cd",
+    "created_at": "2025-08-09T03:30:12Z",
+    "end_time": "2025-09-24T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 100",
+        "price": 0.331,
+        "implied_prob": 0.331
+      },
+      {
+        "name": "100\u2013150",
+        "price": 0.044,
+        "implied_prob": 0.044
+      },
+      {
+        "name": "> 150",
+        "price": 0.625,
+        "implied_prob": 0.625
+      }
+    ],
+    "liquidity_usd": 207759.46,
+    "volume_24h_usd": 32976.97,
+    "volume_total_usd": 1982343.14,
+    "fee_bps": 30,
+    "source_url": "https://predictx.xyz/markets/bozl01q3m7",
+    "resolution": {
+      "outcome": "No"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0066",
+    "title": "Will Country C reach the semi-finals?",
+    "category": "Sports",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x76abb4d9bfac123db30723dd81c261eb770734d6",
+    "creator": "0x51d6679bf068beed300984ae19a762b7789aedb7",
+    "created_at": "2025-05-29T03:30:12Z",
+    "end_time": "2025-08-10T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.625,
+        "implied_prob": 0.625
+      },
+      {
+        "name": "No",
+        "price": 0.375,
+        "implied_prob": 0.375
+      }
+    ],
+    "liquidity_usd": 27029.5,
+    "volume_24h_usd": 26718.8,
+    "volume_total_usd": 163227.89,
+    "fee_bps": 100,
+    "source_url": "https://omen.eth.link/#/50op7xmr8f",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0067",
+    "title": "Will LLM E achieve >90% on benchmark MMLU?",
+    "category": "Tech",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x54a2d8c51387fccc8edd910fcfcfc9d1882135bb",
+    "creator": "0xc7d25d13fc0d7424b6a3c8c26eef8af7cb8156c6",
+    "created_at": "2025-10-08T03:30:12Z",
+    "end_time": "2026-04-03T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 200",
+        "price": 0.131,
+        "implied_prob": 0.131
+      },
+      {
+        "name": "200\u2013300",
+        "price": 0.311,
+        "implied_prob": 0.311
+      },
+      {
+        "name": "> 300",
+        "price": 0.558,
+        "implied_prob": 0.558
+      }
+    ],
+    "liquidity_usd": 43736.13,
+    "volume_24h_usd": 7815.7,
+    "volume_total_usd": 560805.99,
+    "fee_bps": 200,
+    "source_url": "https://omen.eth.link/#/ob7fu99259",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0068",
+    "title": "Will 2025 be a top-3 warmest year on record?",
+    "category": "Weather",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x8cabec63405bb2f4188c20c93cbf105a50a14b7f",
+    "creator": "0xcf9ea8954cbab8359d51bd10e77589864767e7fd",
+    "created_at": "2025-06-11T03:30:12Z",
+    "end_time": "2025-09-03T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 50",
+        "price": 0.518,
+        "implied_prob": 0.518
+      },
+      {
+        "name": "50\u2013100",
+        "price": 0.33,
+        "implied_prob": 0.33
+      },
+      {
+        "name": "> 100",
+        "price": 0.152,
+        "implied_prob": 0.152
+      }
+    ],
+    "liquidity_usd": 78766.96,
+    "volume_24h_usd": 17207.87,
+    "volume_total_usd": 1812621.71,
+    "fee_bps": 30,
+    "source_url": "https://predictx.xyz/markets/fezez5ehr0",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0069",
+    "title": "Will Series H get renewed for Season 3?",
+    "category": "Entertainment",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x02c6e442b081074756dd22aca2b1996e50a74120",
+    "creator": "0xac4aa1f8cf8c80a8f43dd918597e520861f842c2",
+    "created_at": "2025-07-18T03:30:12Z",
+    "end_time": "2025-08-22T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.335,
+        "implied_prob": 0.335
+      },
+      {
+        "name": "No",
+        "price": 0.665,
+        "implied_prob": 0.665
+      }
+    ],
+    "liquidity_usd": 10550.39,
+    "volume_24h_usd": 7665.23,
+    "volume_total_usd": 464877.17,
+    "fee_bps": 150,
+    "source_url": "https://foresight.xyz/markets/8yc8gzkdf6",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0070",
+    "title": "Will BTC close above $100k in 2025?",
+    "category": "Crypto",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x810ae0891ca297d8c2823ff80df9a20e44afd3d4",
+    "creator": "0x2811bdbfe38cefafb4a53f5e2e90028b761ea8ed",
+    "created_at": "2025-08-30T03:30:12Z",
+    "end_time": "2026-02-05T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.355,
+        "implied_prob": 0.355
+      },
+      {
+        "name": "No",
+        "price": 0.645,
+        "implied_prob": 0.645
+      }
+    ],
+    "liquidity_usd": 123498.37,
+    "volume_24h_usd": 37619.5,
+    "volume_total_usd": 1865419.6,
+    "fee_bps": 50,
+    "source_url": "https://predictx.xyz/markets/qe8nvn439e",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0071",
+    "title": "Will US CPI YoY fall below 2% by Q4 2025?",
+    "category": "Macro",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0xb90fa14823ba929b2edeb4d0fa9ae06aad5d6187",
+    "creator": "0x80b0e8565ecf3bfe351a060ced37fdd83197171f",
+    "created_at": "2025-09-04T03:30:12Z",
+    "end_time": "2025-09-16T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.082,
+        "implied_prob": 0.082
+      },
+      {
+        "name": "Option 2",
+        "price": 0.363,
+        "implied_prob": 0.363
+      },
+      {
+        "name": "Option 3",
+        "price": 0.358,
+        "implied_prob": 0.358
+      },
+      {
+        "name": "Option 4",
+        "price": 0.014,
+        "implied_prob": 0.014
+      },
+      {
+        "name": "Option 5",
+        "price": 0.183,
+        "implied_prob": 0.183
+      }
+    ],
+    "liquidity_usd": 170298.31,
+    "volume_24h_usd": 35459.89,
+    "volume_total_usd": 1039890.57,
+    "fee_bps": 150,
+    "source_url": "https://zeitgeist.pm/markets/7n6y2c2bvp",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0072",
+    "title": "Will Candidate X win the 2025 election?",
+    "category": "Politics",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x91aa08910b9de28579220298a5982794f8a23d80",
+    "creator": "0x5fa3137b7bd95451ee7eab737cdc66d005827ae5",
+    "created_at": "2025-08-16T03:30:12Z",
+    "end_time": "2025-11-28T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 100",
+        "price": 0.337,
+        "implied_prob": 0.337
+      },
+      {
+        "name": "100\u2013150",
+        "price": 0.345,
+        "implied_prob": 0.345
+      },
+      {
+        "name": "> 150",
+        "price": 0.318,
+        "implied_prob": 0.318
+      }
+    ],
+    "liquidity_usd": 154516.84,
+    "volume_24h_usd": 20555.4,
+    "volume_total_usd": 2225286.56,
+    "fee_bps": 30,
+    "source_url": "https://polymarket.com/market/9hkhjg4ihg",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0073",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0xafffee12ec3659f30938c50cddfe317a18ca8775",
+    "creator": "0x5bb746e9033d64e9e582175979676c5623a51d8a",
+    "created_at": "2025-09-25T03:30:12Z",
+    "end_time": "2026-01-07T03:30:12Z",
+    "status": "paused",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.748,
+        "implied_prob": 0.748
+      },
+      {
+        "name": "No",
+        "price": 0.252,
+        "implied_prob": 0.252
+      }
+    ],
+    "liquidity_usd": 221310.38,
+    "volume_24h_usd": 16919.16,
+    "volume_total_usd": 539275.75,
+    "fee_bps": 150,
+    "source_url": "https://zeitgeist.pm/markets/27dcbhhlk3",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0074",
+    "title": "Will LLM E achieve >90% on benchmark MMLU?",
+    "category": "Tech",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x5ffdc0affd3b33987d51d6f67d02d4b7a536ccb4",
+    "creator": "0x9902ff9ce966f1675fa42a2d903e63487505e6f2",
+    "created_at": "2025-05-29T03:30:12Z",
+    "end_time": "2025-07-10T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.325,
+        "implied_prob": 0.325
+      },
+      {
+        "name": "No",
+        "price": 0.675,
+        "implied_prob": 0.675
+      }
+    ],
+    "liquidity_usd": 188219.65,
+    "volume_24h_usd": 36991.05,
+    "volume_total_usd": 4067057.23,
+    "fee_bps": 150,
+    "source_url": "https://augury.markets/p0o6h5l3xf",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0075",
+    "title": "Will crude oil average above $100 next quarter?",
+    "category": "Macro",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x701ae5dc6dd62966ab1b0e2e8a1bee6c15c8c623",
+    "creator": "0x00aa756304b2a771ab7742d921b2a0472be870a8",
+    "created_at": "2025-05-08T03:30:12Z",
+    "end_time": "2025-09-09T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 5",
+        "price": 0.237,
+        "implied_prob": 0.237
+      },
+      {
+        "name": "5\u201310",
+        "price": 0.41,
+        "implied_prob": 0.41
+      },
+      {
+        "name": "> 10",
+        "price": 0.353,
+        "implied_prob": 0.353
+      }
+    ],
+    "liquidity_usd": 247775.74,
+    "volume_24h_usd": 22286.58,
+    "volume_total_usd": 2285287.32,
+    "fee_bps": 100,
+    "source_url": "https://foresight.xyz/markets/xxdypvbnhi",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0076",
+    "title": "Will US CPI YoY fall below 2% by Q4 2025?",
+    "category": "Macro",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0xd226158338f135265671da51349f18fd2f9fbafb",
+    "creator": "0x5ae5d75996a39f39e4bc9054230e9fb54ac8fa40",
+    "created_at": "2025-07-15T03:30:12Z",
+    "end_time": "2025-07-29T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.738,
+        "implied_prob": 0.738
+      },
+      {
+        "name": "No",
+        "price": 0.262,
+        "implied_prob": 0.262
+      }
+    ],
+    "liquidity_usd": 84610.6,
+    "volume_24h_usd": 9607.59,
+    "volume_total_usd": 809198.83,
+    "fee_bps": 50,
+    "source_url": "https://omen.eth.link/#/4lit6xiyzv",
+    "resolution": {
+      "outcome": "Option 2"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0077",
+    "title": "Will Artist G win Record of the Year?",
+    "category": "Entertainment",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x28c3867236949f3d7f5676962f7c61e488264487",
+    "creator": "0x5b3e0db5666b64f1ef1e2cfcc5ba506637e5b0a2",
+    "created_at": "2025-05-22T03:30:12Z",
+    "end_time": "2025-05-30T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.2,
+        "implied_prob": 0.2
+      },
+      {
+        "name": "No",
+        "price": 0.8,
+        "implied_prob": 0.8
+      }
+    ],
+    "liquidity_usd": 17961.24,
+    "volume_24h_usd": 9623.27,
+    "volume_total_usd": 764308.27,
+    "fee_bps": 100,
+    "source_url": "https://foresight.xyz/markets/v7fiuxfedz",
+    "resolution": {
+      "outcome": "Option 2"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0078",
+    "title": "Will a major lab release a multimodal 2T+ parameter model?",
+    "category": "AI",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0xbced19cd43bb0271c6646222781933bc3fd7e1a1",
+    "creator": "0x111037c04fac03c68f47c95a553569fdc0d6de01",
+    "created_at": "2025-09-12T03:30:12Z",
+    "end_time": "2026-01-05T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.569,
+        "implied_prob": 0.569
+      },
+      {
+        "name": "No",
+        "price": 0.431,
+        "implied_prob": 0.431
+      }
+    ],
+    "liquidity_usd": 107004.43,
+    "volume_24h_usd": 34591.84,
+    "volume_total_usd": 2217883.23,
+    "fee_bps": 200,
+    "source_url": "https://predictx.xyz/markets/t81iqy5sxa",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0079",
+    "title": "Will Series H get renewed for Season 3?",
+    "category": "Entertainment",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x5ff7ab169bdecb071dff7ef7832fb1f0e564bafa",
+    "creator": "0xaea7c539e15ebbacf63441593f9256b49366cce2",
+    "created_at": "2025-07-30T03:30:12Z",
+    "end_time": "2025-08-17T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.735,
+        "implied_prob": 0.735
+      },
+      {
+        "name": "No",
+        "price": 0.265,
+        "implied_prob": 0.265
+      }
+    ],
+    "liquidity_usd": 184085.35,
+    "volume_24h_usd": 33896.47,
+    "volume_total_usd": 1128369.56,
+    "fee_bps": 30,
+    "source_url": "https://augury.markets/xvda4l3khy",
+    "resolution": {
+      "outcome": "No"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0080",
+    "title": "Will LLM E achieve >90% on benchmark MMLU?",
+    "category": "Tech",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0xd7b6f5d3bcb0d276fadf85afc684b3d62c9cdb72",
+    "creator": "0x2b423bb0b9af2f6de1f20fa9fa6037bfa6bcacda",
+    "created_at": "2025-05-13T03:30:12Z",
+    "end_time": "2025-05-28T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.483,
+        "implied_prob": 0.483
+      },
+      {
+        "name": "No",
+        "price": 0.517,
+        "implied_prob": 0.517
+      }
+    ],
+    "liquidity_usd": 125843.31,
+    "volume_24h_usd": 34430.0,
+    "volume_total_usd": 1339638.6,
+    "fee_bps": 30,
+    "source_url": "https://foresight.xyz/markets/jxnecrysau",
+    "resolution": {
+      "outcome": "Option 2"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0081",
+    "title": "Will BTC close above $100k in 2025?",
+    "category": "Crypto",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0xdc81d8dac3a1db07509a14c114f2fa30fe48275e",
+    "creator": "0xf98ba002d32894b684a27faf23a4aab9a82d5c6f",
+    "created_at": "2025-07-24T03:30:12Z",
+    "end_time": "2025-12-01T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 50",
+        "price": 0.27,
+        "implied_prob": 0.27
+      },
+      {
+        "name": "50\u2013100",
+        "price": 0.467,
+        "implied_prob": 0.467
+      },
+      {
+        "name": "> 100",
+        "price": 0.263,
+        "implied_prob": 0.263
+      }
+    ],
+    "liquidity_usd": 175832.88,
+    "volume_24h_usd": 14918.17,
+    "volume_total_usd": 321968.07,
+    "fee_bps": 30,
+    "source_url": "https://zeitgeist.pm/markets/ijtyold62f",
+    "resolution": {
+      "outcome": "No"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0082",
+    "title": "Will Country Y form a coalition government?",
+    "category": "Politics",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0x78bd89e2f65bf89d7208226b0bfb39b2fc846fed",
+    "creator": "0x4df6511bf20b87df68b78feb69ebbbb3bfde899f",
+    "created_at": "2025-09-04T03:30:12Z",
+    "end_time": "2025-12-16T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.757,
+        "implied_prob": 0.757
+      },
+      {
+        "name": "No",
+        "price": 0.243,
+        "implied_prob": 0.243
+      }
+    ],
+    "liquidity_usd": 195792.04,
+    "volume_24h_usd": 6175.17,
+    "volume_total_usd": 492300.87,
+    "fee_bps": 30,
+    "source_url": "https://zeitgeist.pm/markets/y5sic4s8pn",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0083",
+    "title": "Will Movie F gross over $1B worldwide?",
+    "category": "Entertainment",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0xeeed007415b60638e6e0c4755e84fa72b0eb1426",
+    "creator": "0x50afff177a2cc6bbd2fc250a0d69074169b2414b",
+    "created_at": "2025-06-14T03:30:12Z",
+    "end_time": "2025-07-21T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 200",
+        "price": 0.387,
+        "implied_prob": 0.387
+      },
+      {
+        "name": "200\u2013300",
+        "price": 0.399,
+        "implied_prob": 0.399
+      },
+      {
+        "name": "> 300",
+        "price": 0.214,
+        "implied_prob": 0.214
+      }
+    ],
+    "liquidity_usd": 73739.49,
+    "volume_24h_usd": 10653.3,
+    "volume_total_usd": 1014327.78,
+    "fee_bps": 100,
+    "source_url": "https://polymarket.com/market/xpr2d0vg4w",
+    "resolution": {
+      "outcome": "No"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0084",
+    "title": "Will Ethereum activate proposal P-7702 by Q2 2026?",
+    "category": "Crypto",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x8bf3606015fb3e20a544964751aac25cb9934911",
+    "creator": "0xa90fed371f947c8226becd855a1678fc24f4f0f3",
+    "created_at": "2025-10-21T03:30:12Z",
+    "end_time": "2026-01-06T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.404,
+        "implied_prob": 0.404
+      },
+      {
+        "name": "No",
+        "price": 0.596,
+        "implied_prob": 0.596
+      }
+    ],
+    "liquidity_usd": 232310.03,
+    "volume_24h_usd": 21315.15,
+    "volume_total_usd": 1626780.13,
+    "fee_bps": 50,
+    "source_url": "https://omen.eth.link/#/3rtscpsuov",
+    "resolution": {
+      "outcome": "No"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0085",
+    "title": "Will Policy Z pass before Q4 2025?",
+    "category": "Politics",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0xd441384af42d0ff31aaf5fe42e4fa05b440adf9b",
+    "creator": "0xbf4a93753ad67b62777d29f244eda3267a6b2c01",
+    "created_at": "2025-09-05T03:30:12Z",
+    "end_time": "2026-02-10T03:30:12Z",
+    "status": "paused",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.307,
+        "implied_prob": 0.307
+      },
+      {
+        "name": "No",
+        "price": 0.693,
+        "implied_prob": 0.693
+      }
+    ],
+    "liquidity_usd": 219849.18,
+    "volume_24h_usd": 39532.34,
+    "volume_total_usd": 2338971.62,
+    "fee_bps": 30,
+    "source_url": "https://omen.eth.link/#/nda37e1j7v",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0086",
+    "title": "Will a top-10 token de-peg by 5% this quarter?",
+    "category": "Crypto",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x80081e6033654eaabe7f3f4155e1026526ea94e4",
+    "creator": "0x754eccdfc227cfd16b252c577f9a2fe6887831b8",
+    "created_at": "2025-08-05T03:30:12Z",
+    "end_time": "2025-09-02T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 50",
+        "price": 0.231,
+        "implied_prob": 0.231
+      },
+      {
+        "name": "50\u2013100",
+        "price": 0.515,
+        "implied_prob": 0.515
+      },
+      {
+        "name": "> 100",
+        "price": 0.254,
+        "implied_prob": 0.254
+      }
+    ],
+    "liquidity_usd": 190038.1,
+    "volume_24h_usd": 44619.51,
+    "volume_total_usd": 4438185.25,
+    "fee_bps": 200,
+    "source_url": "https://polymarket.com/market/13hdnh4nre",
+    "resolution": {
+      "outcome": "Yes"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0087",
+    "title": "Will Movie F gross over $1B worldwide?",
+    "category": "Entertainment",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x2bb60197922230d6c728f7b7a010a92266f7b494",
+    "creator": "0x3e416fb606df91b7a66056415c532130e33e3190",
+    "created_at": "2025-08-16T03:30:12Z",
+    "end_time": "2025-12-18T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.479,
+        "implied_prob": 0.479
+      },
+      {
+        "name": "Option 2",
+        "price": 0.075,
+        "implied_prob": 0.075
+      },
+      {
+        "name": "Option 3",
+        "price": 0.446,
+        "implied_prob": 0.446
+      }
+    ],
+    "liquidity_usd": 213401.4,
+    "volume_24h_usd": 48590.98,
+    "volume_total_usd": 5368757.03,
+    "fee_bps": 100,
+    "source_url": "https://polymarket.com/market/9rbdl918sl",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0088",
+    "title": "Will Series H get renewed for Season 3?",
+    "category": "Entertainment",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0xd427e1becac2f8bae5c55d6ec63912a7c2d8fc11",
+    "creator": "0x5e24512c474ea2190d6de25df5a84ea9ab3d0d42",
+    "created_at": "2025-05-11T03:30:12Z",
+    "end_time": "2025-06-11T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.569,
+        "implied_prob": 0.569
+      },
+      {
+        "name": "No",
+        "price": 0.431,
+        "implied_prob": 0.431
+      }
+    ],
+    "liquidity_usd": 125793.19,
+    "volume_24h_usd": 38753.01,
+    "volume_total_usd": 378927.84,
+    "fee_bps": 200,
+    "source_url": "https://predictx.xyz/markets/ocnqdqx6qd",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0089",
+    "title": "Will Ethereum activate proposal P-7702 by Q2 2026?",
+    "category": "Crypto",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x7a5096e5670dfa4a1164bd8a4d1e5c2567b2b5b6",
+    "creator": "0x0c91a95ffbb5272d1f6807d27f13f68265ff90d0",
+    "created_at": "2025-09-09T03:30:12Z",
+    "end_time": "2025-12-27T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.589,
+        "implied_prob": 0.589
+      },
+      {
+        "name": "Option 2",
+        "price": 0.081,
+        "implied_prob": 0.081
+      },
+      {
+        "name": "Option 3",
+        "price": 0.33,
+        "implied_prob": 0.33
+      }
+    ],
+    "liquidity_usd": 79662.57,
+    "volume_24h_usd": 49821.91,
+    "volume_total_usd": 3105575.48,
+    "fee_bps": 200,
+    "source_url": "https://augury.markets/6s5zxqomts",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0090",
+    "title": "Will Ethereum activate proposal P-7702 by Q2 2026?",
+    "category": "Crypto",
+    "platform": "Zeitgeist",
+    "network": "Polkadot",
+    "contract_address": "0xbfe11d10e1b98a8cad3c81df5c7eac6fc84a4eea",
+    "creator": "0x0e00cd8b529686960e6f6b6523b2196ced25100c",
+    "created_at": "2025-07-13T03:30:12Z",
+    "end_time": "2025-10-23T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.607,
+        "implied_prob": 0.607
+      },
+      {
+        "name": "No",
+        "price": 0.393,
+        "implied_prob": 0.393
+      }
+    ],
+    "liquidity_usd": 135919.34,
+    "volume_24h_usd": 19078.17,
+    "volume_total_usd": 2018368.07,
+    "fee_bps": 200,
+    "source_url": "https://zeitgeist.pm/markets/fwt9ua09w1",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0091",
+    "title": "Will US CPI YoY fall below 2% by Q4 2025?",
+    "category": "Macro",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0xfd1e12421de31c67a36ea724eaad155f90841988",
+    "creator": "0xc35e021b2431ba7c6fe43dbf1c923b679451635e",
+    "created_at": "2025-08-15T03:30:12Z",
+    "end_time": "2025-10-10T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 200",
+        "price": 0.332,
+        "implied_prob": 0.332
+      },
+      {
+        "name": "200\u2013300",
+        "price": 0.575,
+        "implied_prob": 0.575
+      },
+      {
+        "name": "> 300",
+        "price": 0.093,
+        "implied_prob": 0.093
+      }
+    ],
+    "liquidity_usd": 181715.0,
+    "volume_24h_usd": 40354.87,
+    "volume_total_usd": 1982544.89,
+    "fee_bps": 50,
+    "source_url": "https://omen.eth.link/#/3q68jov58t",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0092",
+    "title": "Will Candidate X win the 2025 election?",
+    "category": "Politics",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0x5057ce8698149ed1e6c553c7f6125694adfe4d6e",
+    "creator": "0xe0a11cb4c68596b7df15900015b623e5efed4c1f",
+    "created_at": "2025-08-09T03:30:12Z",
+    "end_time": "2025-12-03T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.198,
+        "implied_prob": 0.198
+      },
+      {
+        "name": "No",
+        "price": 0.802,
+        "implied_prob": 0.802
+      }
+    ],
+    "liquidity_usd": 89757.26,
+    "volume_24h_usd": 3632.02,
+    "volume_total_usd": 329754.84,
+    "fee_bps": 150,
+    "source_url": "https://predictx.xyz/markets/clw3jgeqe5",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0093",
+    "title": "Will City J see >50 inches of snow this winter?",
+    "category": "Weather",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0x5d3adb173a7675dc85fbad12e6793616af917110",
+    "creator": "0x7478518536657506e33249810311e9384eb663db",
+    "created_at": "2025-05-12T03:30:12Z",
+    "end_time": "2025-06-19T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 50",
+        "price": 0.058,
+        "implied_prob": 0.058
+      },
+      {
+        "name": "50\u2013100",
+        "price": 0.488,
+        "implied_prob": 0.488
+      },
+      {
+        "name": "> 100",
+        "price": 0.454,
+        "implied_prob": 0.454
+      }
+    ],
+    "liquidity_usd": 144682.24,
+    "volume_24h_usd": 33063.45,
+    "volume_total_usd": 3909878.74,
+    "fee_bps": 200,
+    "source_url": "https://foresight.xyz/markets/rghwzkag6w",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0094",
+    "title": "Will Company D launch a foldable phone this year?",
+    "category": "Tech",
+    "platform": "Augury",
+    "network": "Optimism",
+    "contract_address": "0x1ad9f9731d9fd82214b7bf47505becde91ab0fda",
+    "creator": "0x273bf5b3fafeae7f84ae66f4085967fc4f7a72f9",
+    "created_at": "2025-09-17T03:30:12Z",
+    "end_time": "2025-12-13T03:30:12Z",
+    "status": "paused",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 2",
+        "price": 0.431,
+        "implied_prob": 0.431
+      },
+      {
+        "name": "2\u20135",
+        "price": 0.229,
+        "implied_prob": 0.229
+      },
+      {
+        "name": "> 5",
+        "price": 0.34,
+        "implied_prob": 0.34
+      }
+    ],
+    "liquidity_usd": 42078.04,
+    "volume_24h_usd": 16607.77,
+    "volume_total_usd": 1048677.87,
+    "fee_bps": 200,
+    "source_url": "https://augury.markets/xkk2abkvbl",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0095",
+    "title": "Will Movie F gross over $1B worldwide?",
+    "category": "Entertainment",
+    "platform": "PredictX",
+    "network": "Base",
+    "contract_address": "0xb6e40e3a66eee926ec2c46344e72cd18b8a557f7",
+    "creator": "0xe0c12ec959ee0d2a7c8d14f19d9bd198bb88f2ea",
+    "created_at": "2025-10-18T03:30:12Z",
+    "end_time": "2025-12-28T03:30:12Z",
+    "status": "open",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 50",
+        "price": 0.527,
+        "implied_prob": 0.527
+      },
+      {
+        "name": "50\u2013100",
+        "price": 0.394,
+        "implied_prob": 0.394
+      },
+      {
+        "name": "> 100",
+        "price": 0.079,
+        "implied_prob": 0.079
+      }
+    ],
+    "liquidity_usd": 219741.16,
+    "volume_24h_usd": 39263.16,
+    "volume_total_usd": 2558799.92,
+    "fee_bps": 30,
+    "source_url": "https://predictx.xyz/markets/fwz73whcf5",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0096",
+    "title": "Will BTC close above $100k in 2025?",
+    "category": "Crypto",
+    "platform": "Foresight",
+    "network": "Arbitrum",
+    "contract_address": "0xdd8dad96a2da2b874af7a6b16607904ae90ef7b4",
+    "creator": "0xf5d85b61a5b5bc4c46ea67a9ec825f5960d211e7",
+    "created_at": "2025-10-04T03:30:12Z",
+    "end_time": "2026-02-09T03:30:12Z",
+    "status": "open",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.886,
+        "implied_prob": 0.886
+      },
+      {
+        "name": "No",
+        "price": 0.114,
+        "implied_prob": 0.114
+      }
+    ],
+    "liquidity_usd": 126698.22,
+    "volume_24h_usd": 19535.69,
+    "volume_total_usd": 2208126.3,
+    "fee_bps": 200,
+    "source_url": "https://foresight.xyz/markets/1930i6g61p",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0097",
+    "title": "Will Country Y form a coalition government?",
+    "category": "Politics",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0xa837a3b68c10f1020c9d5afb833d85edc7ad9281",
+    "creator": "0x7080d4d65d248389498e9efa063e03d5ce07c99d",
+    "created_at": "2025-10-01T03:30:12Z",
+    "end_time": "2025-10-17T03:30:12Z",
+    "status": "closed",
+    "outcome_type": "scalar",
+    "options": [
+      {
+        "name": "< 200",
+        "price": 0.156,
+        "implied_prob": 0.156
+      },
+      {
+        "name": "200\u2013300",
+        "price": 0.651,
+        "implied_prob": 0.651
+      },
+      {
+        "name": "> 300",
+        "price": 0.193,
+        "implied_prob": 0.193
+      }
+    ],
+    "liquidity_usd": 18683.98,
+    "volume_24h_usd": 38167.6,
+    "volume_total_usd": 2937146.78,
+    "fee_bps": 100,
+    "source_url": "https://polymarket.com/market/3mco075re0",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0098",
+    "title": "Will Policy Z pass before Q4 2025?",
+    "category": "Politics",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0xdab80cb6627ef5360393bec9f0bd12205a349711",
+    "creator": "0x487b5e3bfc4a84b80eb9432f3b35d2fba717046d",
+    "created_at": "2025-09-03T03:30:12Z",
+    "end_time": "2026-02-23T03:30:12Z",
+    "status": "open",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.365,
+        "implied_prob": 0.365
+      },
+      {
+        "name": "Option 2",
+        "price": 0.383,
+        "implied_prob": 0.383
+      },
+      {
+        "name": "Option 3",
+        "price": 0.252,
+        "implied_prob": 0.252
+      }
+    ],
+    "liquidity_usd": 119659.35,
+    "volume_24h_usd": 39077.09,
+    "volume_total_usd": 4156808.35,
+    "fee_bps": 50,
+    "source_url": "https://polymarket.com/market/dkvr5nbhgp",
+    "resolution": null,
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0099",
+    "title": "Will LLM E achieve >90% on benchmark MMLU?",
+    "category": "Tech",
+    "platform": "Polymarket",
+    "network": "Polygon",
+    "contract_address": "0x0b9dcecc8fe4f86bc4f7f3e4a4fc490444ac04ad",
+    "creator": "0xd70005a8691e8f74c4732da3a287583fff0dd803",
+    "created_at": "2025-08-02T03:30:12Z",
+    "end_time": "2025-08-15T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "binary",
+    "options": [
+      {
+        "name": "Yes",
+        "price": 0.273,
+        "implied_prob": 0.273
+      },
+      {
+        "name": "No",
+        "price": 0.727,
+        "implied_prob": 0.727
+      }
+    ],
+    "liquidity_usd": 188742.28,
+    "volume_24h_usd": 16810.91,
+    "volume_total_usd": 1711347.29,
+    "fee_bps": 30,
+    "source_url": "https://polymarket.com/market/dsechu3ycp",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  },
+  {
+    "market_id": "MKT-0100",
+    "title": "Will Policy Z pass before Q4 2025?",
+    "category": "Politics",
+    "platform": "Omen",
+    "network": "Gnosis",
+    "contract_address": "0x9135bbcbf69a2cafff9fab81ec9a8539e5cf35fb",
+    "creator": "0x7f6181573c3dfe3eaa9c516827e32726cb71dd02",
+    "created_at": "2025-07-30T03:30:12Z",
+    "end_time": "2025-10-30T03:30:12Z",
+    "status": "resolved",
+    "outcome_type": "multiple_choice",
+    "options": [
+      {
+        "name": "Option 1",
+        "price": 0.455,
+        "implied_prob": 0.455
+      },
+      {
+        "name": "Option 2",
+        "price": 0.359,
+        "implied_prob": 0.359
+      },
+      {
+        "name": "Option 3",
+        "price": 0.186,
+        "implied_prob": 0.186
+      }
+    ],
+    "liquidity_usd": 224399.36,
+    "volume_24h_usd": 18735.78,
+    "volume_total_usd": 2153765.5,
+    "fee_bps": 50,
+    "source_url": "https://omen.eth.link/#/cstnpezikm",
+    "resolution": {
+      "outcome": "Option 1"
+    },
+    "notes": "synthetic dataset for GitHub demo; prices are implied probabilities; do not trade on this data"
+  }
+]
